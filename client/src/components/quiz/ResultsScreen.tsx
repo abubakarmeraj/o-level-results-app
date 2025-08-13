@@ -141,10 +141,70 @@ export default function ResultsScreen({
               <div className="text-sm text-gray-600">Survival Rate</div>
             </div>
           </div>
+          
+          {/* Comparison to Others */}
+          {stats?.stats && stats.stats.averageFearScore !== undefined && (
+            <div className="mt-4 pt-3 border-t border-gray-300">
+              <div className="text-sm text-center">
+                {results.fearScore > stats.stats.averageFearScore ? (
+                  <span className="text-orange-600 font-medium">
+                    📈 You're {results.fearScore - stats.stats.averageFearScore}% more anxious than average
+                  </span>
+                ) : results.fearScore < stats.stats.averageFearScore ? (
+                  <span className="text-green-600 font-medium">
+                    📉 You're {stats.stats.averageFearScore - results.fearScore}% less anxious than average
+                  </span>
+                ) : (
+                  <span className="text-blue-600 font-medium">
+                    🎯 You're exactly at the average fear level!
+                  </span>
+                )}
+              </div>
+            </div>
+          )}
         </div>
 
+        {/* Community Stats */}
+        {stats?.stats && (
+          <div className="bg-quiz-blue/20 rounded-2xl p-4 mb-6">
+            <h3 className="font-bold text-quiz-dark mb-3 text-center">How Others Are Feeling:</h3>
+            <div className="grid grid-cols-2 gap-4 text-center">
+              <div>
+                <div className="text-2xl font-bold text-quiz-dark" data-testid="text-average-fear">
+                  {stats.stats.averageFearScore}%
+                </div>
+                <div className="text-sm text-gray-600">Average Fear</div>
+              </div>
+              <div>
+                <div className="text-2xl font-bold text-quiz-dark" data-testid="text-total-submissions">
+                  {stats.stats.totalResponses}
+                </div>
+                <div className="text-sm text-gray-600">Total Submissions</div>
+              </div>
+            </div>
+            
+            {/* Category Distribution */}
+            {Object.keys(stats.stats.categoryStats).length > 0 && (
+              <div className="mt-4 pt-3 border-t border-gray-300">
+                <div className="text-sm font-medium text-quiz-dark mb-2">Fear Level Distribution:</div>
+                <div className="space-y-2">
+                  {Object.entries(stats.stats.categoryStats)
+                    .sort(([,a], [,b]) => (b as number) - (a as number))
+                    .slice(0, 3)
+                    .map(([category, count]) => (
+                      <div key={category} className="flex justify-between items-center text-sm">
+                        <span className="text-gray-600">{category}</span>
+                        <span className="font-medium text-quiz-dark">{count as number} people</span>
+                      </div>
+                    ))}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
         {/* Share Reminder */}
-        <div className="bg-quiz-blue/20 rounded-2xl p-4 mb-6">
+        <div className="bg-quiz-yellow/20 rounded-2xl p-4 mb-6">
           <div className="flex items-center justify-center gap-3">
             <span className="text-2xl">📸</span>
             <span className="text-quiz-dark font-medium">

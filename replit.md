@@ -41,7 +41,8 @@ Preferred communication style: Simple, everyday language.
 ### Component Structure
 - **Landing Screen**: Welcome interface with live statistics display
 - **Quiz Screen**: Progressive question flow with animated transitions and warning messages
-- **Results Screen**: Animated results reveal with category visualization and sharing features
+- **Results Screen**: Animated results reveal with category visualization, personal vs community comparison, and sharing features
+- **Community Analytics**: Real-time average fear level display, category distribution, and personal comparison metrics
 - **UI Components**: Modular component library with consistent styling and accessibility features
 
 ## External Dependencies
