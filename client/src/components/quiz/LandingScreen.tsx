@@ -21,6 +21,7 @@ export default function LandingScreen({ onStartQuiz }: LandingScreenProps) {
           </h1>
           <p className="text-lg text-gray-600 leading-relaxed">
             Your fate awaits… but let's see how scared you really are. 😱
+            --Abubakar Here to make you laugh and keep you entertained.
           </p>
         </div>
 
@@ -28,7 +29,10 @@ export default function LandingScreen({ onStartQuiz }: LandingScreenProps) {
         <div className="bg-quiz-yellow/20 rounded-2xl p-4 mb-8">
           <div className="flex justify-around text-center">
             <div>
-              <div className="text-2xl font-bold text-quiz-dark" data-testid="text-total-responses">
+              <div
+                className="text-2xl font-bold text-quiz-dark"
+                data-testid="text-total-responses"
+              >
                 {stats?.stats?.totalResponses || 0}
               </div>
               <div className="text-sm text-gray-600">Brave Souls</div>
@@ -45,7 +49,7 @@ export default function LandingScreen({ onStartQuiz }: LandingScreenProps) {
         </div>
 
         {/* Start Button */}
-        <button 
+        <button
           onClick={onStartQuiz}
           className="w-full bg-quiz-orange text-white font-bold py-4 px-8 rounded-2xl text-xl button-hover focus:outline-none focus:ring-4 focus:ring-quiz-orange/50"
           data-testid="button-start-quiz"

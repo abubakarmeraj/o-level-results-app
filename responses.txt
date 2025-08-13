@@ -12,3 +12,10 @@
 13/08/2025 20:44:29 | Iron Man | zen-mode, run-away, party, diplomatic-immunity, grades-everything, once | Fear Score: 48 | Category: Cautious Optimist
 13/08/2025 20:44:59 | ferfervg | panic-mode, resit, normal-day, they-chill, skills-matter, few-times | Fear Score: 35 | Category: Chill Warrior
 13/08/2025 20:46:50 | ferfervg | panic-mode, resit, normal-day, they-chill, skills-matter, few-times | Fear Score: 35 | Category: Chill Warrior
+13/08/2025 20:47:16 | refvwev | zen-mode, blame-system, hide, they-chill, skills-matter, once | Fear Score: 35 | Category: Chill Warrior
+13/08/2025 20:48:04 | rfvefvwf | panic-mode, run-away, hide, adoption, grades-everything, lost-count | Fear Score: 88 | Category: Panic Mode Activated
+13/08/2025 20:53:02 | fergg | panic-mode, celebrate, hide, they-chill, both-important, once | Fear Score: 41 | Category: Cautious Optimist
+13/08/2025 20:53:50 | fergg | panic-mode, celebrate, hide, they-chill, both-important, once | Fear Score: 41 | Category: Cautious Optimist
+13/08/2025 20:53:53 | fergg | panic-mode, celebrate, hide, they-chill, both-important, once | Fear Score: 41 | Category: Cautious Optimist
+13/08/2025 20:53:56 | fergg | panic-mode, celebrate, hide, they-chill, both-important, once | Fear Score: 41 | Category: Cautious Optimist
+13/08/2025 20:54:09 | fergg | panic-mode, celebrate, hide, they-chill, both-important, once | Fear Score: 41 | Category: Cautious Optimist
