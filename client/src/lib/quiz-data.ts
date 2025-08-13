@@ -206,35 +206,35 @@ export const fearCategories: Record<string, FearCategory> = {
   "Fearless Legend": {
     name: "Fearless Legend",
     emoji: "😎",
-    description: "Wow! Nothing can shake you! You're either super confident or you've mastered the art of zen. Results day is just another Tuesday for you!",
+    description: "Abubakar believes you're absolutely unstoppable! Nothing can shake you! You're either super confident or you've mastered the art of zen. Results day is just another Tuesday for you!",
     range: [0, 20],
     gradientClass: "from-green-500 to-blue-500"
   },
   "Chill Warrior": {
     name: "Chill Warrior",
     emoji: "😌",
-    description: "You're keeping it cool! A little nervous energy but mostly confident in your abilities. You've prepared well and it shows!",
+    description: "Abubakar believes you're keeping it cool! A little nervous energy but mostly confident in your abilities. You've prepared well and it shows!",
     range: [21, 40],
     gradientClass: "from-blue-400 to-green-400"
   },
   "Cautious Optimist": {
     name: "Cautious Optimist",
     emoji: "😅",
-    description: "You've got some butterflies, but you're keeping it together! That nervous energy might just be excitement in disguise. You've got this!",
+    description: "Abubakar believes you've got some butterflies, but you're keeping it together! That nervous energy might just be excitement in disguise. You've got this!",
     range: [41, 60],
     gradientClass: "from-yellow-400 to-orange-400"
   },
   "Stress Monster": {
     name: "Stress Monster",
     emoji: "😰",
-    description: "Okay, we can feel the anxiety from here! Take a deep breath - you've made it this far, and that's already an achievement. Remember, grades don't define you!",
+    description: "Abubakar believes we can feel the anxiety from here! Take a deep breath - you've made it this far, and that's already an achievement. Remember, grades don't define you!",
     range: [61, 80],
     gradientClass: "from-orange-500 to-red-400"
   },
   "Panic Mode Activated": {
     name: "Panic Mode Activated",
     emoji: "💀",
-    description: "Full meltdown mode engaged! You might want to start practicing your 'surprised' face for results day. But hey, at least you're honest about your fears!",
+    description: "Abubakar believes full meltdown mode is engaged! You might want to start practicing your 'surprised' face for results day. But hey, at least you're honest about your fears!",
     range: [81, 100],
     gradientClass: "from-red-500 to-red-700"
   }
