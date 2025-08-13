@@ -10,6 +10,7 @@ export default function Quiz() {
   const [currentStep, setCurrentStep] = useState<QuizStep>("landing");
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [answers, setAnswers] = useState<QuizOption[]>([]);
+  const [userName, setUserName] = useState("");
 
   const startQuiz = () => {
     setCurrentStep("quiz");
@@ -39,6 +40,7 @@ export default function Quiz() {
     setCurrentStep("landing");
     setCurrentQuestionIndex(0);
     setAnswers([]);
+    setUserName("");
   };
 
   return (
@@ -51,14 +53,17 @@ export default function Quiz() {
         <QuizScreen
           currentQuestionIndex={currentQuestionIndex}
           answers={answers}
+          userName={userName}
           onNextQuestion={nextQuestion}
           onPreviousQuestion={previousQuestion}
+          onNameChange={setUserName}
         />
       )}
       
       {currentStep === "results" && (
         <ResultsScreen
           answers={answers}
+          userName={userName}
           onRetakeQuiz={resetQuiz}
         />
       )}

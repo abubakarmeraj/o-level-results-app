@@ -5,6 +5,7 @@ export const insertQuizResponseSchema = z.object({
   answers: z.array(z.string()).min(5).max(7),
   fearScore: z.number().min(0).max(100).optional(),
   category: z.string().optional(),
+  name: z.string().optional(),
 });
 
 export type InsertQuizResponse = z.infer<typeof insertQuizResponseSchema>;
@@ -14,6 +15,7 @@ export interface QuizResponse {
   answers: string[];
   fearScore?: number;
   category?: string;
+  name?: string;
   timestamp: string;
 }
 

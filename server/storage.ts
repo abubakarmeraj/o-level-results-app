@@ -67,7 +67,7 @@ export class MemStorage implements IStorage {
         hour12: false
       }).replace(',', '');
       
-      const logLine = `${formattedTimestamp} | ${answersString} | Fear Score: ${insertResponse.fearScore || 'N/A'} | Category: ${insertResponse.category || 'N/A'}\n`;
+      const logLine = `${formattedTimestamp} | ${insertResponse.name || 'Anonymous'} | ${answersString} | Fear Score: ${insertResponse.fearScore || 'N/A'} | Category: ${insertResponse.category || 'N/A'}\n`;
       
       await fs.appendFile(this.responsesFilePath, logLine, 'utf8');
     } catch (error) {

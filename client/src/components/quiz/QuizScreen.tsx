@@ -4,15 +4,19 @@ import { quizQuestions, warningMessages, type QuizOption } from "@/lib/quiz-data
 interface QuizScreenProps {
   currentQuestionIndex: number;
   answers: QuizOption[];
+  userName: string;
   onNextQuestion: (selectedOption: QuizOption) => void;
   onPreviousQuestion: () => void;
+  onNameChange: (name: string) => void;
 }
 
 export default function QuizScreen({ 
   currentQuestionIndex, 
   answers, 
+  userName,
   onNextQuestion, 
-  onPreviousQuestion 
+  onPreviousQuestion,
+  onNameChange
 }: QuizScreenProps) {
   const [selectedOption, setSelectedOption] = useState<QuizOption | null>(null);
   const [showWarning, setShowWarning] = useState(false);
@@ -52,6 +56,19 @@ export default function QuizScreen({
   return (
     <div className="min-h-screen flex items-center justify-center p-4">
       <div className="quiz-card card-shadow rounded-3xl p-6 md:p-8 max-w-lg w-full">
+        {/* Name Input */}
+        <div className="mb-6">
+          <input
+            type="text"
+            placeholder="Your name (optional) 😊"
+            value={userName}
+            onChange={(e) => onNameChange(e.target.value)}
+            className="w-full px-4 py-3 rounded-xl border-2 border-quiz-gray focus:border-quiz-orange focus:outline-none text-quiz-dark font-medium bg-white placeholder-gray-400"
+            data-testid="input-name"
+            maxLength={50}
+          />
+        </div>
+
         {/* Progress Bar */}
         <div className="mb-6">
           <div className="flex justify-between items-center mb-2">

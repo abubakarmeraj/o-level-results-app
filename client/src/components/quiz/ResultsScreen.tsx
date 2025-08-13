@@ -6,10 +6,11 @@ import { useToast } from "@/hooks/use-toast";
 
 interface ResultsScreenProps {
   answers: QuizOption[];
+  userName: string;
   onRetakeQuiz: () => void;
 }
 
-export default function ResultsScreen({ answers, onRetakeQuiz }: ResultsScreenProps) {
+export default function ResultsScreen({ answers, userName, onRetakeQuiz }: ResultsScreenProps) {
   const [showResults, setShowResults] = useState(false);
   const { toast } = useToast();
   const queryClient = useQueryClient();
@@ -20,7 +21,7 @@ export default function ResultsScreen({ answers, onRetakeQuiz }: ResultsScreenPr
   });
 
   const submitMutation = useMutation({
-    mutationFn: async (data: { answers: string[]; fearScore: number; category: string }) => {
+    mutationFn: async (data: { answers: string[]; fearScore: number; category: string; name?: string }) => {
       const response = await apiRequest("POST", "/api/submit", data);
       return response.json();
     },
@@ -50,6 +51,7 @@ export default function ResultsScreen({ answers, onRetakeQuiz }: ResultsScreenPr
         answers: answers.map(a => a.value),
         fearScore: results.fearScore,
         category: results.category.name,
+        name: userName.trim() || undefined,
       });
     }, 2000);
 
@@ -75,7 +77,7 @@ export default function ResultsScreen({ answers, onRetakeQuiz }: ResultsScreenPr
         <div className="mb-8">
           <div className="text-6xl mb-4 animate-pulse-slow">{results.category.emoji}</div>
           <h1 className="text-2xl md:text-3xl font-bold text-quiz-dark mb-2">
-            The Oracle Has Spoken!
+            {userName.trim() ? `${userName.trim()}, the Oracle Has Spoken!` : "The Oracle Has Spoken!"}
           </h1>
           <p className="text-gray-600">Your fear level has been calculated...</p>
         </div>
