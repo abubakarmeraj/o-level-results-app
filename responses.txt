@@ -8,3 +8,6 @@
 13/08/2025 20:38:46 | ibrahim | completely-prepared, celebrate, party, they-chill, grades-everything, never | Fear Score: 19 | Category: Fearless Legend
 13/08/2025 20:42:27 | ibrahim | completely-prepared, celebrate, party, they-chill, grades-everything, never | Fear Score: 19 | Category: Fearless Legend
 13/08/2025 20:42:36 | ibrahim | completely-prepared, celebrate, party, they-chill, grades-everything, never | Fear Score: 19 | Category: Fearless Legend
+13/08/2025 20:43:46 | Eman | somewhat-ready, resit, hide, diplomatic-immunity, life-random, lost-count | Fear Score: 53 | Category: Cautious Optimist
+13/08/2025 20:44:29 | Iron Man | zen-mode, run-away, party, diplomatic-immunity, grades-everything, once | Fear Score: 48 | Category: Cautious Optimist
+13/08/2025 20:44:59 | ferfervg | panic-mode, resit, normal-day, they-chill, skills-matter, few-times | Fear Score: 35 | Category: Chill Warrior
