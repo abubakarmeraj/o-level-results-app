@@ -35,7 +35,7 @@ Preferred communication style: Simple, everyday language.
 - **Question Flow**: Multi-step wizard with progress tracking and mandatory name collection
 - **Name Validation**: Required name input field with real-time validation and visual feedback
 - **Scoring System**: Fear score calculation based on weighted responses (0-100 scale)
-- **Categorization**: Algorithm that maps fear scores to personality categories with custom descriptions
+- **Categorization**: 5-tier fear level system (0-20% "Fearless Legend", 21-40% "Chill Warrior", 41-60% "Cautious Optimist", 61-80% "Stress Monster", 81-100% "Panic Mode Activated")
 - **Response Handling**: Real-time form validation and submission with optimistic updates
 
 ### Component Structure

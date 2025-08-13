@@ -203,33 +203,40 @@ export const quizQuestions: QuizQuestion[] = [
 ];
 
 export const fearCategories: Record<string, FearCategory> = {
-  "Completely Doomed": {
-    name: "Completely Doomed",
-    emoji: "💀",
-    description: "Yikes! You might want to start practicing your 'surprised' face for when you open those results. But hey, at least you're honest about your fears! 😅",
-    range: [75, 100],
-    gradientClass: "from-red-500 to-red-600"
-  },
-  "Slightly Nervous": {
-    name: "Slightly Nervous", 
-    emoji: "😅",
-    description: "You've got some butterflies, but you're keeping it together! A healthy amount of nerves shows you care. You've got this! 💪",
-    range: [40, 74],
-    gradientClass: "from-yellow-500 to-orange-500"
-  },
   "Fearless Legend": {
     name: "Fearless Legend",
     emoji: "😎",
-    description: "Wow! Nothing can shake you! You're either super confident or you've mastered the art of zen. Either way, we're impressed! 🌟",
-    range: [15, 39],
+    description: "Wow! Nothing can shake you! You're either super confident or you've mastered the art of zen. Results day is just another Tuesday for you!",
+    range: [0, 20],
     gradientClass: "from-green-500 to-blue-500"
   },
-  "Results-Don't-Matter Guru": {
-    name: "Results-Don't-Matter Guru",
-    emoji: "🧘",
-    description: "You've transcended the material world of grades! You know that your worth isn't defined by numbers. Enlightened level achieved! ✨",
-    range: [0, 14],
-    gradientClass: "from-purple-500 to-pink-500"
+  "Chill Warrior": {
+    name: "Chill Warrior",
+    emoji: "😌",
+    description: "You're keeping it cool! A little nervous energy but mostly confident in your abilities. You've prepared well and it shows!",
+    range: [21, 40],
+    gradientClass: "from-blue-400 to-green-400"
+  },
+  "Cautious Optimist": {
+    name: "Cautious Optimist",
+    emoji: "😅",
+    description: "You've got some butterflies, but you're keeping it together! That nervous energy might just be excitement in disguise. You've got this!",
+    range: [41, 60],
+    gradientClass: "from-yellow-400 to-orange-400"
+  },
+  "Stress Monster": {
+    name: "Stress Monster",
+    emoji: "😰",
+    description: "Okay, we can feel the anxiety from here! Take a deep breath - you've made it this far, and that's already an achievement. Remember, grades don't define you!",
+    range: [61, 80],
+    gradientClass: "from-orange-500 to-red-400"
+  },
+  "Panic Mode Activated": {
+    name: "Panic Mode Activated",
+    emoji: "💀",
+    description: "Full meltdown mode engaged! You might want to start practicing your 'surprised' face for results day. But hey, at least you're honest about your fears!",
+    range: [81, 100],
+    gradientClass: "from-red-500 to-red-700"
   }
 };
 
@@ -245,7 +252,7 @@ export function calculateFearCategory(answers: QuizOption[]): { category: FearCa
   const totalScore = answers.reduce((sum, answer) => sum + answer.fearScore, 0);
   const averageScore = totalScore / answers.length;
   
-  let selectedCategory = fearCategories["Slightly Nervous"];
+  let selectedCategory = fearCategories["Cautious Optimist"]; // Default fallback
   
   for (const category of Object.values(fearCategories)) {
     if (averageScore >= category.range[0] && averageScore <= category.range[1]) {

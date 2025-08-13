@@ -3,3 +3,8 @@
 13/08/2025 20:30:05 | panic-mode, resit, normal-day, witness-protection, grades-everything, lost-count | Fear Score: 68 | Category: Slightly Nervous
 13/08/2025 20:30:37 | panic-mode, blame-system, hide, diplomatic-immunity, both-important, once | Fear Score: 58 | Category: Slightly Nervous
 13/08/2025 20:31:05 | zen-mode, celebrate, party, they-chill, grades-everything, never | Fear Score: 21 | Category: Fearless Legend
+13/08/2025 20:36:49 | Abubakar | somewhat-ready, run-away, hibernate, adoption, life-random, lost-count | Fear Score: 63 | Category: Slightly Nervous
+13/08/2025 20:38:17 | ali | panic-mode, run-away, normal-day, witness-protection, life-random, lost-count | Fear Score: 63 | Category: Slightly Nervous
+13/08/2025 20:38:46 | ibrahim | completely-prepared, celebrate, party, they-chill, grades-everything, never | Fear Score: 19 | Category: Fearless Legend
+13/08/2025 20:42:27 | ibrahim | completely-prepared, celebrate, party, they-chill, grades-everything, never | Fear Score: 19 | Category: Fearless Legend
+13/08/2025 20:42:36 | ibrahim | completely-prepared, celebrate, party, they-chill, grades-everything, never | Fear Score: 19 | Category: Fearless Legend
