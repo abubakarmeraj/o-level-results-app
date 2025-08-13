@@ -32,7 +32,8 @@ Preferred communication style: Simple, everyday language.
 - **Session Management**: Connect-pg-simple for PostgreSQL session storage
 
 ### Quiz Logic Architecture
-- **Question Flow**: Multi-step wizard with progress tracking
+- **Question Flow**: Multi-step wizard with progress tracking and mandatory name collection
+- **Name Validation**: Required name input field with real-time validation and visual feedback
 - **Scoring System**: Fear score calculation based on weighted responses (0-100 scale)
 - **Categorization**: Algorithm that maps fear scores to personality categories with custom descriptions
 - **Response Handling**: Real-time form validation and submission with optimistic updates

@@ -48,10 +48,12 @@ export default function QuizScreen({
   };
 
   const handleNext = () => {
-    if (selectedOption) {
+    if (selectedOption && userName.trim().length > 0) {
       onNextQuestion(selectedOption);
     }
   };
+
+  const canProceed = selectedOption && userName.trim().length > 0;
 
   return (
     <div className="min-h-screen flex items-center justify-center p-4">
@@ -60,13 +62,22 @@ export default function QuizScreen({
         <div className="mb-6">
           <input
             type="text"
-            placeholder="Your name (optional) 😊"
+            placeholder="Enter your name 😊"
             value={userName}
             onChange={(e) => onNameChange(e.target.value)}
-            className="w-full px-4 py-3 rounded-xl border-2 border-quiz-gray focus:border-quiz-orange focus:outline-none text-quiz-dark font-medium bg-white placeholder-gray-400"
+            className={`w-full px-4 py-3 rounded-xl border-2 focus:outline-none text-quiz-dark font-medium bg-white placeholder-gray-400 ${
+              userName.trim().length === 0 ? 'border-quiz-red' : 'border-quiz-gray focus:border-quiz-orange'
+            }`}
             data-testid="input-name"
             maxLength={50}
+            required
           />
+          {userName.trim().length === 0 && (
+            <p className="text-quiz-red text-sm mt-2 flex items-center">
+              <span className="mr-2">⚠️</span>
+              Please enter your name to continue
+            </p>
+          )}
         </div>
 
         {/* Progress Bar */}
@@ -147,7 +158,7 @@ export default function QuizScreen({
           
           <button 
             onClick={handleNext}
-            disabled={!selectedOption}
+            disabled={!canProceed}
             className="bg-quiz-blue text-white font-bold py-3 px-8 rounded-xl button-hover disabled:opacity-50 disabled:cursor-not-allowed"
             data-testid="button-next"
           >

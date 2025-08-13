@@ -51,7 +51,7 @@ export default function ResultsScreen({ answers, userName, onRetakeQuiz }: Resul
         answers: answers.map(a => a.value),
         fearScore: results.fearScore,
         category: results.category.name,
-        name: userName.trim() || undefined,
+        name: userName.trim(),
       });
     }, 2000);
 
@@ -77,7 +77,7 @@ export default function ResultsScreen({ answers, userName, onRetakeQuiz }: Resul
         <div className="mb-8">
           <div className="text-6xl mb-4 animate-pulse-slow">{results.category.emoji}</div>
           <h1 className="text-2xl md:text-3xl font-bold text-quiz-dark mb-2">
-            {userName.trim() ? `${userName.trim()}, the Oracle Has Spoken!` : "The Oracle Has Spoken!"}
+            {userName.trim()}, the Oracle Has Spoken!
           </h1>
           <p className="text-gray-600">Your fear level has been calculated...</p>
         </div>
