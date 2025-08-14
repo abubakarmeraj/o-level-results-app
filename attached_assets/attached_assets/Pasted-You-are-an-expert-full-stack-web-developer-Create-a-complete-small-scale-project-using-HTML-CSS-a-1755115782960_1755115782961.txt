@@ -1,0 +1,125 @@
+You are an expert full-stack web developer. Create a complete small-scale project using HTML, CSS, and JavaScript for the frontend, and Node.js with Express for the backend, so it can run perfectly on Replit’s free tier.
+
+Project Goal:
+Build a playful “O-Level Results Day Fear Quiz” web app for my classmates who are waiting for their O-Level/IGCSE results. The app should be funny, slightly teasing, and collect their responses into a responses.txt file on the same server for later analysis.
+
+General Requirements:
+
+Project Structure
+
+index.js → Node.js Express backend.
+
+public/ folder → All frontend files (HTML, CSS, JS, images).
+
+responses.txt → Stores all quiz results in plain text.
+
+Backend should serve static frontend files via express.static('public').
+
+Project should be fully functional by just clicking Run on Replit and opening the web preview link.
+
+Backend and frontend code should be well-commented for easy customization.
+
+Frontend Requirements:
+
+Landing Screen:
+
+Fun intro text: “Hey there! Ready for 19th August? 😏”
+
+A playful subheading: “Your fate awaits… but let’s see how scared you really are.”
+
+A Start Quiz button to begin.
+
+Quiz Flow:
+
+5–7 multiple-choice questions with funny answer options (radio buttons or big emoji buttons).
+
+Example Questions:
+
+"How ready are you for the big day?"
+
+"What will you do if your grades are… unexpected?"
+
+"Do you think you'll see the sunrise on the 20th?"
+
+"What's your level of parental survival confidence?"
+
+"Do results even matter, or are skills more important?"
+
+Between some questions, inject quick humorous comments or fake “warning” messages like: “Oh boy… this isn’t looking good…” or “The fear level is rising!”
+
+Use playful emojis and bright colors for UI.
+
+Results Screen:
+
+Show their calculated fear category based on answers:
+
+“Completely Doomed” (most fearful answers)
+
+“Slightly Nervous”
+
+“Fearless Legend”
+
+“Results-Don’t-Matter Guru”
+
+Display a funny short message for each category.
+
+A “Share Screenshot” reminder so they can screenshot and send it to friends.
+
+Mobile-friendly:
+
+Make sure UI works on phones, with large buttons and responsive layout.
+
+Backend Requirements (Node.js + Express):
+
+Setup Express to serve frontend and handle POST requests.
+
+Create an endpoint:
+
+POST /submit → Receives quiz data from the frontend.
+
+Extract answers, join them into a comma-separated string, prepend a timestamp, and append to responses.txt.
+
+Format in responses.txt:
+
+YYYY-MM-DD HH:mm:ss | answer1, answer2, answer3, ...
+
+Each submission should be on a new line.
+
+If responses.txt doesn’t exist, create it automatically.
+
+Include basic error handling — if the write fails, send an error JSON response.
+
+Respond to the frontend with { success: true } after saving.
+
+Frontend-to-Backend Communication:
+
+Use the Fetch API in JavaScript to send the answers as JSON to /submit.
+
+Example:
+
+fetch('/submit', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ answers: [...] })
+});
+
+
+On success, proceed to show results page.
+
+Styling & UX Notes:
+
+Use bright, friendly colors like yellow, orange, and light blue.
+
+Fonts: Use a playful Google Font like "Comic Neue" or "Baloo 2".
+
+Buttons: Large, rounded, with hover effects.
+
+Include fun emoji icons next to each answer choice.
+
+Final Delivery:
+
+Complete runnable project with index.js, public/ folder, and responses.txt (auto-generated).
+
+All code should be clean, modular, and easy to modify for new questions or answers.
+
+Must run with no additional setup beyond “Run” in Replit.
